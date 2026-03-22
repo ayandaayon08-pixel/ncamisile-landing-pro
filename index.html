@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Ncamisile Glow Bar – Natural Skincare · Luxury & Glow</title>
+<meta name="description" content="Premium natural skincare from South Africa. Turmeric oil, glow soap, body scrubs and more. Order via WhatsApp."/>
+<meta name="keywords" content="turmeric skincare South Africa, glow skin products, natural skincare near me, beauty products South Africa"/>
+<meta property="og:title" content="Ncamisile Glow Bar"/>
+<meta property="og:description" content="Glow Naturally. Feel Confident. Premium natural skincare handcrafted in South Africa."/>
+<meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Ncamisile Glow Bar","description":"Natural skincare – turmeric oil, glow soap, body scrubs","address":{"@type":"PostalAddress","streetAddress":"15 Somlandela Drive, Newtown B eNanda"},"telephone":"+27729254542","url":"https://ncamisileglowbar.co.za"}
+</script>
+<style>
+/* ══════════════════════════════════════
+   ORIGINAL CSS — UNCHANGED
+   ══════════════════════════════════════ */
+:root {
+  --gold: #C9962B;
+  --gold-light: #E8C46A;
+  --gold-pale: #F5E6C0;
+  --nude: #F0E0CC;
+  --nude-dark: #D9B99A;
+  --brown: #5C3A1E;
+  --brown-dark: #3B2210;
+  --cream: #FAF6EF;
+  --white: #FFFDF9;
+  --text: #2C1A0E;
+  --text-light: #7A5C40;
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Cormorant Garamond', serif;
+  --font-ui: 'Jost', sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--cream);color:var(--text);overflow-x:hidden}
+img{max-width:100%;display:block}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+/* ── NAVBAR ── */
+#navbar{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;height:70px;background:rgba(250,246,239,0.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,150,43,0.2);transition:box-shadow .3s}
+#navbar.scrolled{box-shadow:0 4px 30px rgba(92,58,30,0.12)}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-logo img{height:44px;width:auto}
+.nav-logo-text{font-family:var(--font-display);font-size:1.1rem;color:var(--brown);letter-spacing:.04em;line-height:1.2}
+.nav-logo-text span{display:block;font-size:.65rem;color:var(--gold);font-family:var(--font-ui);letter-spacing:.18em;text-transform:uppercase;font-weight:300}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{text-decoration:none;font-family:var(--font-ui);font-size:.82rem;color:var(--text-light);letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.cart-btn{position:relative;background:none;border:none;cursor:pointer;padding:8px;color:var(--brown)}
+.cart-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.5}
+.cart-count{position:absolute;top:2px;right:2px;background:var(--gold);color:#fff;font-family:var(--font-ui);font-size:.6rem;font-weight:600;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(0);transition:all .2s}
+.cart-count.show{opacity:1;transform:scale(1)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:8px}
+.hamburger span{width:22px;height:1.5px;background:var(--brown);border-radius:2px;transition:all .3s}
+@media(max-width:768px){
+  .nav-links{display:none;position:fixed;top:70px;left:0;right:0;background:var(--white);flex-direction:column;padding:20px 5vw 30px;border-bottom:1px solid var(--gold-pale);gap:0;z-index:999}
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--gold-pale)}
+  .nav-links a{display:block;padding:14px 0;font-size:.9rem}
+  .hamburger{display:flex}
+}
+
+/* ── HERO ── */
+#hero{min-height:100svh;padding-top:70px;display:grid;grid-template-columns:1fr 1fr;align-items:center;background:linear-gradient(135deg,var(--cream) 55%,var(--gold-pale) 100%);position:relative;overflow:hidden}
+#hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 70% 50%,rgba(232,196,106,0.18) 0%,transparent 70%);pointer-events:none}
+.hero-content{padding:60px 5vw 60px 7vw;animation:fadeUp .9s ease both}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,150,43,0.12);border:1px solid rgba(201,150,43,0.3);border-radius:100px;padding:6px 16px;font-family:var(--font-ui);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:24px}
+.hero-badge::before{content:'✦';font-size:.6rem}
+.hero-title{font-family:var(--font-display);font-size:clamp(2.4rem,5vw,4rem);line-height:1.1;color:var(--brown);font-weight:700;margin-bottom:8px}
+.hero-title em{font-style:italic;color:var(--gold)}
+.hero-sub{font-family:var(--font-body);font-size:clamp(1.2rem,2.5vw,1.7rem);color:var(--text-light);font-weight:300;letter-spacing:.02em;margin-bottom:28px;line-height:1.4}
+.hero-desc{font-family:var(--font-ui);font-size:.9rem;color:var(--text-light);line-height:1.7;max-width:380px;margin-bottom:40px;font-weight:300}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;text-decoration:none;font-family:var(--font-ui);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:15px 32px;border-radius:100px;border:none;cursor:pointer;transition:all .3s;box-shadow:0 8px 30px rgba(201,150,43,0.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(201,150,43,0.5)}
+.btn-secondary{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--brown);text-decoration:none;font-family:var(--font-ui);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:14px 28px;border-radius:100px;border:1.5px solid var(--nude-dark);cursor:pointer;transition:all .3s}
+.btn-secondary:hover{border-color:var(--gold);color:var(--gold)}
+.hero-stats{display:flex;gap:32px;margin-top:44px;padding-top:32px;border-top:1px solid rgba(201,150,43,0.2)}
+.stat-item{text-align:left}
+.stat-num{font-family:var(--font-display);font-size:1.8rem;color:var(--gold);font-weight:700}
+.stat-lbl{font-family:var(--font-ui);font-size:.7rem;color:var(--text-light);text-transform:uppercase;letter-spacing:.1em;margin-top:2px;font-weight:300}
+.hero-image{position:relative;height:100%;min-height:500px;display:flex;align-items:center;justify-content:center;padding:40px 5vw 40px 0}
+.hero-img-wrap{position:relative;width:min(380px,80vw)}
+.hero-img-wrap::before{content:'';position:absolute;inset:-16px;border:1px solid rgba(201,150,43,0.3);border-radius:40% 60% 55% 45%/45% 40% 60% 55%;animation:morphBorder 8s ease-in-out infinite}
+.hero-img-wrap::after{content:'✦ Natural ✦ Organic ✦ Glow';position:absolute;bottom:-30px;right:-20px;font-family:var(--font-ui);font-size:.65rem;letter-spacing:.15em;color:var(--gold);text-transform:uppercase;background:var(--white);border:1px solid var(--gold-pale);padding:8px 16px;border-radius:100px;white-space:nowrap}
+.hero-img-wrap img{width:100%;border-radius:38% 62% 50% 50%/40% 42% 58% 60%;object-fit:cover;aspect-ratio:3/4;box-shadow:0 30px 80px rgba(92,58,30,0.25);animation:morphImage 8s ease-in-out infinite}
+@keyframes morphBorder{0%,100%{border-radius:40% 60% 55% 45%/45% 40% 60% 55%}50%{border-radius:55% 45% 40% 60%/60% 55% 45% 40%}}
+@keyframes morphImage{0%,100%{border-radius:38% 62% 50% 50%/40% 42% 58% 60%}50%{border-radius:52% 48% 40% 60%/58% 60% 40% 42%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:768px){
+  #hero{grid-template-columns:1fr;text-align:center;padding-top:80px}
+  .hero-content{padding:40px 5vw 20px;order:2}
+  .hero-image{order:1;padding:30px 10vw 10px;min-height:320px}
+  .hero-img-wrap{width:min(260px,70vw)}
+  .hero-img-wrap::after{display:none}
+  .hero-stats{justify-content:center}
+  .hero-btns{justify-content:center}
+  .hero-desc{margin:0 auto 40px}
+}
+
+/* ── MARQUEE ── */
+.marquee-strip{background:linear-gradient(90deg,var(--brown),var(--gold),var(--brown));color:#fff;padding:14px 0;overflow:hidden}
+.marquee-inner{display:flex;gap:0;animation:marqueeScroll 22s linear infinite;white-space:nowrap}
+.marquee-inner span{font-family:var(--font-ui);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;padding:0 28px;opacity:.9}
+.marquee-inner span.dot{opacity:.5;padding:0 4px}
+@keyframes marqueeScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SECTION COMMONS ── */
+.section-header{text-align:center;margin-bottom:60px}
+.section-label{font-family:var(--font-ui);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:400;margin-bottom:12px;display:block}
+.section-title{font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);color:var(--brown);font-weight:700;line-height:1.15}
+.section-title em{font-style:italic;color:var(--gold)}
+.section-sub{font-family:var(--font-ui);font-size:.9rem;color:var(--text-light);font-weight:300;line-height:1.7;max-width:480px;margin:12px auto 0}
+
+/* ── BENEFITS ── */
+#benefits{padding:90px 5vw;background:var(--white)}
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;max-width:1000px;margin:0 auto}
+.benefit-card{text-align:center;padding:36px 24px;border:1px solid var(--gold-pale);border-radius:20px;background:var(--cream);transition:all .3s}
+.benefit-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(201,150,43,0.15);border-color:var(--gold)}
+.benefit-icon{font-size:2.4rem;margin-bottom:16px;display:block}
+.benefit-title{font-family:var(--font-display);font-size:1.15rem;color:var(--brown);font-weight:600;margin-bottom:10px}
+.benefit-text{font-family:var(--font-ui);font-size:.83rem;color:var(--text-light);line-height:1.7;font-weight:300}
+
+/* ── PRODUCTS ── */
+#products{padding:90px 5vw;background:var(--cream)}
+.products-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1100px;margin:0 auto}
+@media(min-width:768px){.products-grid{grid-template-columns:repeat(3,1fr)}}
+.product-card{background:var(--white);border-radius:24px;overflow:hidden;border:1px solid var(--gold-pale);cursor:pointer;transition:all .3s;display:flex;flex-direction:column}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(92,58,30,0.15);border-color:var(--gold)}
+.product-img{position:relative;aspect-ratio:1;overflow:hidden}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.product-card:hover .product-img img{transform:scale(1.06)}
+.product-badge{position:absolute;top:12px;left:12px;font-family:var(--font-ui);font-size:.64rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:100px}
+.badge-bestseller{background:var(--gold);color:#fff}
+.badge-new{background:var(--brown);color:#fff}
+.badge-organic{background:#5C7A4A;color:#fff}
+.badge-wellness{background:#7A4A6A;color:#fff}
+.product-info{padding:18px 18px 20px;flex:1;display:flex;flex-direction:column}
+.product-name{font-family:var(--font-display);font-size:1.1rem;color:var(--brown);font-weight:600;margin-bottom:6px}
+.product-benefit{font-family:var(--font-ui);font-size:.78rem;color:var(--text-light);font-weight:300;line-height:1.5;margin-bottom:14px;flex:1}
+.product-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto}
+.product-price{font-family:var(--font-display);font-size:1.3rem;color:var(--gold);font-weight:700}
+.add-to-cart-btn{background:linear-gradient(135deg,var(--gold),#A07020);color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;padding:10px 18px;border-radius:100px;transition:all .3s;flex-shrink:0}
+.add-to-cart-btn:hover{transform:scale(1.05);box-shadow:0 6px 20px rgba(201,150,43,0.4)}
+.add-to-cart-btn.added{background:linear-gradient(135deg,#4A7A4A,#2D5A2D)}
+
+/* ── MODAL ── */
+.modal-overlay{position:fixed;inset:0;z-index:2000;background:rgba(44,26,14,0.7);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:var(--white);border-radius:28px;max-width:800px;width:100%;max-height:90svh;overflow-y:auto;transform:scale(.95) translateY(20px);transition:transform .3s;position:relative}
+.modal-overlay.open .modal{transform:scale(1) translateY(0)}
+.modal-close{position:absolute;top:16px;right:16px;z-index:10;background:var(--cream);border:none;cursor:pointer;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--brown);transition:all .2s}
+.modal-close:hover{background:var(--gold-pale);color:var(--gold)}
+.modal-inner{display:grid;grid-template-columns:1fr 1fr}
+.modal-img{aspect-ratio:1;overflow:hidden;border-radius:28px 0 0 28px}
+.modal-img img{width:100%;height:100%;object-fit:cover}
+.modal-details{padding:36px 32px;overflow-y:auto}
+.modal-badge{font-family:var(--font-ui);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:100px;display:inline-block;margin-bottom:16px}
+.modal-name{font-family:var(--font-display);font-size:1.8rem;color:var(--brown);font-weight:700;margin-bottom:8px;line-height:1.2}
+.modal-price{font-family:var(--font-display);font-size:2rem;color:var(--gold);font-weight:700;margin-bottom:16px}
+.modal-desc{font-family:var(--font-ui);font-size:.88rem;color:var(--text-light);line-height:1.8;font-weight:300;margin-bottom:20px}
+.modal-benefits{list-style:none;margin-bottom:24px}
+.modal-benefits li{font-family:var(--font-ui);font-size:.83rem;color:var(--text-light);padding:6px 0;border-bottom:1px solid var(--gold-pale);display:flex;align-items:center;gap:8px;font-weight:300}
+.modal-benefits li::before{content:'✦';color:var(--gold);font-size:.6rem}
+.modal-variant-label{font-family:var(--font-ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--text-light);margin-bottom:10px;font-weight:500}
+.modal-variants{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.variant-btn{font-family:var(--font-ui);font-size:.78rem;padding:8px 18px;border-radius:100px;border:1.5px solid var(--nude-dark);background:transparent;cursor:pointer;color:var(--brown);transition:all .2s}
+.variant-btn.active,.variant-btn:hover{border-color:var(--gold);background:var(--gold-pale);color:var(--brown)}
+.modal-add-btn{width:100%;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:16px;border-radius:100px;transition:all .3s;box-shadow:0 8px 30px rgba(201,150,43,0.35)}
+.modal-add-btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(201,150,43,0.5)}
+@media(max-width:640px){
+  .modal-inner{grid-template-columns:1fr}
+  .modal-img{border-radius:28px 28px 0 0;aspect-ratio:4/3}
+  .modal-details{padding:24px 20px 28px}
+}
+
+/* ── CART DRAWER ── */
+.cart-overlay{position:fixed;inset:0;z-index:1500;background:rgba(44,26,14,0.5);opacity:0;pointer-events:none;transition:opacity .3s}
+.cart-overlay.open{opacity:1;pointer-events:all}
+.cart-drawer{position:fixed;top:0;right:0;bottom:0;z-index:1600;width:min(420px,100vw);background:var(--white);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);box-shadow:-20px 0 60px rgba(44,26,14,0.15)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-header{padding:24px 24px 20px;border-bottom:1px solid var(--gold-pale);display:flex;align-items:center;justify-content:space-between}
+.cart-title{font-family:var(--font-display);font-size:1.5rem;color:var(--brown);font-weight:700}
+.cart-close-btn{background:none;border:none;cursor:pointer;color:var(--text-light);font-size:1.4rem;line-height:1}
+.cart-body{flex:1;overflow-y:auto;padding:20px 24px}
+.cart-empty{text-align:center;padding:60px 0;color:var(--text-light);font-family:var(--font-ui);font-size:.9rem;font-weight:300}
+.cart-empty .empty-icon{font-size:3rem;margin-bottom:16px;display:block;opacity:.4}
+.cart-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--gold-pale);align-items:center}
+.cart-item-img{width:64px;height:64px;border-radius:12px;overflow:hidden;flex-shrink:0}
+.cart-item-img img{width:100%;height:100%;object-fit:cover}
+.cart-item-info{flex:1;min-width:0}
+.cart-item-name{font-family:var(--font-display);font-size:1rem;color:var(--brown);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cart-item-variant{font-family:var(--font-ui);font-size:.73rem;color:var(--text-light);font-weight:300;margin-bottom:6px}
+.cart-item-price{font-family:var(--font-display);font-size:1rem;color:var(--gold);font-weight:700}
+.cart-item-qty{display:flex;align-items:center;gap:10px;margin-top:8px}
+.qty-btn{width:26px;height:26px;border-radius:50%;background:var(--cream);border:1px solid var(--nude-dark);cursor:pointer;font-size:1rem;color:var(--brown);display:flex;align-items:center;justify-content:center;transition:all .2s;flex-shrink:0}
+.qty-btn:hover{background:var(--gold-pale);border-color:var(--gold)}
+.qty-num{font-family:var(--font-ui);font-size:.9rem;font-weight:500;color:var(--brown);min-width:20px;text-align:center}
+.cart-item-remove{background:none;border:none;cursor:pointer;color:var(--nude-dark);font-size:1.1rem;padding:4px;transition:color .2s}
+.cart-item-remove:hover{color:#C0392B}
+.cart-footer{padding:20px 24px 30px;border-top:1px solid var(--gold-pale);background:var(--cream)}
+.cart-total-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.cart-total-label{font-family:var(--font-ui);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-light);font-weight:400}
+.cart-total-amount{font-family:var(--font-display);font-size:1.8rem;color:var(--gold);font-weight:700}
+.checkout-wa-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:17px;border-radius:100px;transition:all .3s;box-shadow:0 8px 30px rgba(37,211,102,0.35)}
+.checkout-wa-btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(37,211,102,0.45)}
+.checkout-wa-btn svg{width:20px;height:20px;flex-shrink:0}
+
+/* ── ABOUT ── */
+#about{padding:90px 5vw;background:linear-gradient(135deg,var(--brown-dark) 0%,var(--brown) 100%);color:#fff;position:relative;overflow:hidden}
+#about::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 80% 50%,rgba(201,150,43,0.12) 0%,transparent 70%);pointer-events:none}
+.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1100px;margin:0 auto;position:relative;z-index:1}
+.about-label{color:var(--gold-light);margin-bottom:12px}
+.about-title{font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);color:#fff;font-weight:700;line-height:1.2;margin-bottom:24px}
+.about-title em{font-style:italic;color:var(--gold-light)}
+.about-text{font-family:var(--font-ui);font-size:.9rem;color:rgba(255,255,255,.75);line-height:1.85;font-weight:300;margin-bottom:16px}
+.about-quote{border-left:3px solid var(--gold);padding-left:20px;margin:28px 0;font-family:var(--font-body);font-size:1.3rem;font-style:italic;color:var(--gold-light);line-height:1.5}
+.about-contact{margin-top:32px}
+.about-contact a{font-family:var(--font-ui);font-size:.85rem;color:rgba(255,255,255,.7);text-decoration:none;display:flex;align-items:center;gap:8px;margin-bottom:10px;transition:color .2s;font-weight:300}
+.about-contact a:hover{color:var(--gold-light)}
+.about-contact a::before{font-size:.9rem}
+.about-image{position:relative}
+.about-img-frame{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:3/4;max-width:380px;margin:0 auto;box-shadow:0 30px 80px rgba(0,0,0,0.4)}
+.about-img-frame img{width:100%;height:100%;object-fit:cover}
+.about-img-frame::after{content:'Ncamisile Khumalo\AFounder & Creator';white-space:pre;position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(44,26,14,0.92));padding:40px 24px 24px;font-family:var(--font-display);font-size:1rem;color:#fff;font-weight:500;text-align:center;line-height:1.5}
+@media(max-width:768px){
+  .about-inner{grid-template-columns:1fr;gap:40px}
+  .about-image{order:-1}
+}
+
+/* ── TESTIMONIALS (original styles) ── */
+#testimonials{padding:90px 5vw;background:var(--white)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1100px;margin:0 auto 50px}
+.testimonial-card{background:var(--cream);border:1px solid var(--gold-pale);border-radius:20px;padding:28px 24px;transition:all .3s}
+.testimonial-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(201,150,43,0.12);border-color:var(--gold)}
+.testimonial-stars{color:var(--gold);font-size:1rem;letter-spacing:2px;margin-bottom:14px}
+.testimonial-text{font-family:var(--font-body);font-size:1.05rem;font-style:italic;color:var(--text-light);line-height:1.7;margin-bottom:18px}
+.testimonial-author{font-family:var(--font-ui);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--brown);font-weight:500}
+.add-testimonial-section{text-align:center;max-width:600px;margin:0 auto}
+.add-testimonial-section h3{font-family:var(--font-display);font-size:1.5rem;color:var(--brown);margin-bottom:8px}
+.add-testimonial-section p{font-family:var(--font-ui);font-size:.85rem;color:var(--text-light);font-weight:300;margin-bottom:28px}
+.testimonial-form{text-align:left}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-family:var(--font-ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-light);font-weight:500;margin-bottom:6px}
+.form-group input,.form-group textarea,.form-group select{width:100%;background:var(--cream);border:1.5px solid var(--gold-pale);border-radius:12px;padding:12px 16px;font-family:var(--font-ui);font-size:.9rem;color:var(--brown);font-weight:300;outline:none;transition:border-color .2s;appearance:none}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--gold)}
+.form-group textarea{resize:vertical;min-height:100px}
+.submit-testimonial-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:14px 32px;border-radius:100px;transition:all .3s;box-shadow:0 8px 20px rgba(201,150,43,0.3)}
+.submit-testimonial-btn:hover{transform:translateY(-2px)}
+
+/* ── FOOTER ── */
+footer{background:var(--brown-dark);color:rgba(255,255,255,.8);padding:60px 5vw 30px}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;max-width:1100px;margin:0 auto 50px}
+.footer-brand .nav-logo-text{color:#fff}
+.footer-brand .nav-logo-text span{color:var(--gold-light)}
+.footer-desc{font-family:var(--font-ui);font-size:.83rem;color:rgba(255,255,255,.55);line-height:1.8;margin-top:16px;font-weight:300;max-width:280px}
+.footer-heading{font-family:var(--font-display);font-size:1rem;color:var(--gold-light);font-weight:600;margin-bottom:20px;letter-spacing:.04em}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:10px}
+.footer-links a{font-family:var(--font-ui);font-size:.83rem;color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s;font-weight:300}
+.footer-links a:hover{color:var(--gold-light)}
+.footer-contact{font-family:var(--font-ui);font-size:.83rem;color:rgba(255,255,255,.55);line-height:2;font-weight:300}
+.footer-contact a{color:rgba(255,255,255,.55);text-decoration:none;transition:color .2s}
+.footer-contact a:hover{color:var(--gold-light)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;font-family:var(--font-ui);font-size:.75rem;color:rgba(255,255,255,.35);font-weight:300;flex-wrap:wrap;gap:12px}
+@media(max-width:768px){
+  .footer-inner{grid-template-columns:1fr;gap:32px}
+  .footer-bottom{justify-content:center;text-align:center}
+}
+
+/* ── FLOATING WA BUTTON ── */
+.float-wa{position:fixed;bottom:28px;right:24px;z-index:900;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#25D366,#128C7E);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(37,211,102,0.4);text-decoration:none;transition:all .3s;animation:waPulse 2.5s ease-in-out infinite}
+.float-wa:hover{transform:scale(1.1);box-shadow:0 12px 40px rgba(37,211,102,0.55)}
+.float-wa svg{width:28px;height:28px;fill:#fff}
+@keyframes waPulse{0%,100%{box-shadow:0 8px 30px rgba(37,211,102,.4),0 0 0 0 rgba(37,211,102,.3)}50%{box-shadow:0 8px 30px rgba(37,211,102,.4),0 0 0 14px rgba(37,211,102,0)}}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:100px;right:24px;z-index:2500;background:var(--brown);color:#fff;font-family:var(--font-ui);font-size:.82rem;font-weight:400;padding:12px 20px;border-radius:100px;box-shadow:0 8px 30px rgba(44,26,14,0.3);transform:translateY(20px);opacity:0;transition:all .3s;pointer-events:none;white-space:nowrap}
+.toast.show{transform:translateY(0);opacity:1}
+
+/* ══════════════════════════════════════
+   NEW ADDITIONS ONLY — appended below
+   original CSS above is 100% untouched
+   ══════════════════════════════════════ */
+
+/* Notification banner */
+#notifBanner{position:fixed;top:70px;left:0;right:0;z-index:950;background:linear-gradient(90deg,rgba(59,34,16,.97),rgba(92,58,30,.97));color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;height:0;overflow:hidden;opacity:0;transition:height .4s,opacity .4s}
+#notifBanner.vis{height:44px;opacity:1}
+.nb-inner{display:flex;align-items:center;gap:10px;font-family:var(--font-ui);font-size:.78rem;font-weight:300;letter-spacing:.04em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.nb-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0;animation:nbPulse 1.8s infinite}
+@keyframes nbPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+.nb-close{background:none;border:none;color:rgba(255,255,255,.5);cursor:pointer;font-size:1rem;padding:4px 8px;flex-shrink:0;transition:color .2s;line-height:1}
+.nb-close:hover{color:#fff}
+
+/* Testimonial extras — love button & reply */
+.t-actions{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--gold-pale);flex-wrap:wrap}
+.love-btn{background:none;border:1px solid var(--gold-pale);border-radius:100px;cursor:pointer;font-size:.78rem;font-family:var(--font-ui);color:var(--text-light);padding:5px 14px;transition:all .2s;display:flex;align-items:center;gap:5px}
+.love-btn:hover,.love-btn.loved{border-color:#e0727c;color:#e0727c;background:rgba(224,114,124,.07)}
+.love-btn.loved{font-weight:600}
+/* reply btn only visible in admin mode */
+.reply-btn{display:none;background:none;border:1px solid var(--gold-pale);border-radius:100px;cursor:pointer;font-size:.76rem;font-family:var(--font-ui);color:var(--gold);padding:5px 14px;transition:all .2s}
+.reply-btn:hover{border-color:var(--gold);background:rgba(201,150,43,.08)}
+body.admin-mode .reply-btn{display:inline-flex;align-items:center;gap:4px}
+.reply-wrap{display:none;margin-top:10px}
+.reply-wrap.open{display:block}
+.reply-wrap textarea{width:100%;background:var(--cream);border:1.5px solid var(--gold-pale);border-radius:12px;padding:10px 14px;font-family:var(--font-ui);font-size:.83rem;color:var(--brown);outline:none;resize:vertical;min-height:70px;transition:border-color .2s}
+.reply-wrap textarea:focus{border-color:var(--gold)}
+.reply-send{margin-top:6px;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:8px 20px;border-radius:100px;transition:opacity .2s}
+.reply-send:hover{opacity:.85}
+.owner-reply{margin-top:12px;background:rgba(201,150,43,.1);border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:10px 14px}
+.owner-reply-lbl{font-family:var(--font-ui);font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;color:var(--gold);font-weight:600;margin-bottom:4px}
+.owner-reply-txt{font-family:var(--font-body);font-size:.95rem;font-style:italic;color:var(--brown);line-height:1.5}
+
+/* Hidden owner trigger */
+#ownerBtn{position:fixed;bottom:10px;left:10px;z-index:800;background:none;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.58rem;color:rgba(92,58,30,.2);letter-spacing:.06em;padding:6px 8px;transition:color .3s;user-select:none}
+#ownerBtn:hover{color:rgba(92,58,30,.5)}
+/* admin badge shown when logged in */
+#adminBadge{display:none;position:fixed;top:76px;right:16px;z-index:990;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border-radius:100px;padding:5px 14px;font-family:var(--font-ui);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;box-shadow:0 4px 16px rgba(201,150,43,.4);cursor:pointer}
+#adminBadge.on{display:block}
+
+/* Admin password popup */
+#passOverlay{position:fixed;inset:0;z-index:3500;background:rgba(44,26,14,.82);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+#passOverlay.on{opacity:1;pointer-events:all}
+#passBox{background:var(--white);border-radius:24px;padding:40px 36px;max-width:360px;width:90%;text-align:center;transform:scale(.94);transition:transform .3s;box-shadow:0 30px 80px rgba(44,26,14,.3)}
+#passOverlay.on #passBox{transform:scale(1)}
+#passBox h3{font-family:var(--font-display);font-size:1.5rem;color:var(--brown);margin-bottom:6px;font-weight:700}
+#passBox p{font-family:var(--font-ui);font-size:.82rem;color:var(--text-light);font-weight:300;margin-bottom:24px}
+#passInput{width:100%;background:var(--cream);border:1.5px solid var(--gold-pale);border-radius:12px;padding:13px 16px;text-align:center;font-family:var(--font-ui);font-size:1rem;color:var(--brown);letter-spacing:.2em;outline:none;transition:border-color .2s;margin-bottom:16px}
+#passInput:focus{border-color:var(--gold)}
+#passInput.err{border-color:#c0392b;animation:shake .4s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+#passEnter{width:100%;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:14px;border-radius:100px;transition:all .3s;box-shadow:0 6px 20px rgba(201,150,43,.35);margin-bottom:12px}
+#passEnter:hover{transform:translateY(-1px)}
+#passCancel{background:none;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.8rem;color:var(--text-light);text-decoration:underline}
+
+/* Admin panel drawer */
+#apOverlay{position:fixed;inset:0;z-index:3000;background:rgba(44,26,14,.48);opacity:0;pointer-events:none;transition:opacity .3s}
+#apOverlay.on{opacity:1;pointer-events:all}
+#adminPanel{position:fixed;top:0;right:0;bottom:0;z-index:3100;width:min(500px,100vw);background:var(--white);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);box-shadow:-24px 0 80px rgba(44,26,14,.2)}
+#adminPanel.on{transform:translateX(0)}
+.ap-head{padding:22px 24px 18px;border-bottom:1px solid var(--gold-pale);display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,var(--brown),var(--brown-dark))}
+.ap-head-title{font-family:var(--font-display);font-size:1.3rem;color:#fff;font-weight:700}
+.ap-head-sub{font-family:var(--font-ui);font-size:.72rem;color:rgba(255,255,255,.5);letter-spacing:.08em;margin-top:2px}
+.ap-close{background:rgba(255,255,255,.15);border:none;cursor:pointer;color:#fff;width:34px;height:34px;border-radius:50%;font-size:1.1rem;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.ap-close:hover{background:rgba(255,255,255,.28)}
+.ap-body{flex:1;overflow-y:auto;padding:20px 24px 32px}
+.ap-sec{font-family:var(--font-ui);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px;margin-top:26px;display:flex;align-items:center;gap:8px}
+.ap-sec::after{content:'';flex:1;height:1px;background:var(--gold-pale)}
+
+/* product accordion */
+.ap-prod{border:1px solid var(--gold-pale);border-radius:16px;margin-bottom:10px;overflow:hidden;transition:border-color .2s}
+.ap-prod:hover{border-color:var(--nude-dark)}
+.ap-prod-tog{width:100%;background:none;border:none;cursor:pointer;padding:14px 16px;display:flex;align-items:center;gap:12px;text-align:left;transition:background .2s}
+.ap-prod-tog:hover{background:var(--cream)}
+.ap-prod-tog img{width:44px;height:44px;border-radius:10px;object-fit:cover;flex-shrink:0}
+.ap-prod-info{flex:1;min-width:0}
+.ap-prod-name{font-family:var(--font-display);font-size:1rem;color:var(--brown);font-weight:600}
+.ap-prod-price{font-family:var(--font-ui);font-size:.78rem;color:var(--gold);font-weight:500}
+.ap-arrow{color:var(--text-light);font-size:.75rem;transition:transform .25s;flex-shrink:0}
+.ap-prod.open .ap-arrow{transform:rotate(180deg)}
+.ap-fields{display:none;padding:4px 16px 16px;background:var(--cream);border-top:1px solid var(--gold-pale)}
+.ap-prod.open .ap-fields{display:block}
+.ap-lbl{display:block;font-family:var(--font-ui);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-light);margin-bottom:5px;font-weight:500;margin-top:12px}
+.ap-input{width:100%;background:var(--white);border:1.5px solid var(--gold-pale);border-radius:10px;padding:10px 13px;font-family:var(--font-ui);font-size:.85rem;color:var(--brown);font-weight:300;outline:none;transition:border-color .2s}
+.ap-input:focus{border-color:var(--gold)}
+.ap-input.ta{resize:vertical;min-height:68px}
+
+/* badge picker */
+.badge-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:4px}
+.bc{padding:5px 14px;border-radius:100px;font-family:var(--font-ui);font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:2px solid transparent;transition:all .2s;opacity:.65}
+.bc.sel{opacity:1;border-color:rgba(0,0,0,.2);transform:scale(1.07)}
+
+/* variants editor */
+.ve{background:var(--white);border:1.5px solid var(--gold-pale);border-radius:10px;padding:10px 12px;margin-top:4px}
+.vc-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px;min-height:10px}
+.vc{display:inline-flex;align-items:center;gap:6px;background:var(--gold-pale);border-radius:100px;padding:5px 12px;font-family:var(--font-ui);font-size:.76rem;color:var(--brown)}
+.vc-del{background:none;border:none;cursor:pointer;color:var(--text-light);font-size:.8rem;line-height:1;padding:0;transition:color .2s}
+.vc-del:hover{color:#c0392b}
+.va-row{display:flex;gap:7px}
+.va-inp{flex:1;background:var(--cream);border:1.5px solid var(--gold-pale);border-radius:8px;padding:7px 10px;font-family:var(--font-ui);font-size:.8rem;color:var(--brown);outline:none;transition:border-color .2s}
+.va-inp:focus{border-color:var(--gold)}
+.va-add{background:var(--gold);color:#fff;border:none;cursor:pointer;border-radius:8px;padding:7px 14px;font-family:var(--font-ui);font-size:.78rem;font-weight:500;transition:background .2s}
+.va-add:hover{background:var(--brown)}
+
+/* qty field */
+.qty-field-row{display:flex;align-items:center;gap:10px;margin-top:4px}
+.qty-field-row input{width:80px;background:var(--white);border:1.5px solid var(--gold-pale);border-radius:10px;padding:9px 12px;font-family:var(--font-ui);font-size:.9rem;color:var(--brown);text-align:center;outline:none;transition:border-color .2s}
+.qty-field-row input:focus{border-color:var(--gold)}
+.qty-badge{font-family:var(--font-ui);font-size:.75rem;color:var(--text-light);font-weight:300}
+
+/* save & add & logout buttons */
+#apSave{width:100%;background:linear-gradient(135deg,var(--gold),var(--brown));color:#fff;border:none;cursor:pointer;font-family:var(--font-ui);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:16px;border-radius:100px;transition:all .3s;box-shadow:0 8px 28px rgba(201,150,43,.35);margin-top:20px}
+#apSave:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(201,150,43,.48)}
+.ap-add-btn{width:100%;background:transparent;border:2px dashed var(--gold-pale);color:var(--gold);cursor:pointer;font-family:var(--font-ui);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;padding:13px;border-radius:100px;transition:all .3s;margin-top:6px}
+.ap-add-btn:hover{border-color:var(--gold);background:rgba(201,150,43,.06)}
+#apLogout{width:100%;background:transparent;border:1.5px solid rgba(92,58,30,.18);color:var(--text-light);cursor:pointer;font-family:var(--font-ui);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:12px;border-radius:100px;transition:all .3s;margin-top:10px}
+#apLogout:hover{border-color:var(--nude-dark);color:var(--brown)}
+.ap-del-btn{background:rgba(192,57,43,.1);border:1px solid rgba(192,57,43,.28);color:#c0392b;border-radius:100px;padding:7px 18px;font-family:var(--font-ui);font-size:.74rem;cursor:pointer;letter-spacing:.06em;text-transform:uppercase;transition:all .2s;margin-top:12px}
+.ap-del-btn:hover{background:rgba(192,57,43,.18)}
+</style>
+</head>
+<body>
+
+<!-- ── NOTIFICATION BANNER (NEW) ── -->
+<div id="notifBanner">
+  <div class="nb-inner">
+    <span class="nb-dot"></span>
+    <span id="nbText"></span>
+  </div>
+  <button class="nb-close" id="nbClose">✕</button>
+</div>
+
+<!-- ── ADMIN BADGE (NEW) ── -->
+<div id="adminBadge" onclick="openAP()">⚙ Owner Mode</div>
+
+<!-- NAVBAR (ORIGINAL — UNCHANGED) -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">
+    <img src="logo.png" alt="Ncamisile Glow Bar Logo" onerror="this.style.display='none'"/>
+    <div class="nav-logo-text">
+      Ncamisile Glow Bar
+      <span>Natural Skincare</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#products">Shop</a></li>
+    <li><a href="#benefits">Benefits</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="cart-btn" id="cartToggle" aria-label="Open cart">
+      <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO (ORIGINAL — UNCHANGED) -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">Handcrafted in South Africa</div>
+    <h1 class="hero-title">Glow <em>Naturally.</em><br/>Feel Confident.</h1>
+    <p class="hero-sub">Premium Natural Skincare</p>
+    <p class="hero-desc">Crafted with love from the heart of eNanda — turmeric oils, glow soaps, and wellness products that unlock your skin's natural radiance.</p>
+    <div class="hero-btns">
+      <a href="#products" class="btn-primary">✦ Shop Now</a>
+      <a href="#about" class="btn-secondary">Our Story</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">100%</div><div class="stat-lbl">Natural</div></div>
+      <div class="stat-item"><div class="stat-num">6+</div><div class="stat-lbl">Products</div></div>
+      <div class="stat-item"><div class="stat-num">ZA</div><div class="stat-lbl">Made Locally</div></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-img-wrap">
+      <img src="hero-bg.jpg" alt="Ncamisile – Founder of Ncamisile Glow Bar" onerror="this.src='https://via.placeholder.com/380x500/F0E0CC/5C3A1E?text=Ncamisile'"/>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE (ORIGINAL — UNCHANGED) -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner" id="marqueeInner"></div>
+</div>
+
+<!-- BENEFITS (ORIGINAL — UNCHANGED) -->
+<section id="benefits">
+  <div class="section-header">
+    <span class="section-label">Why Choose Us</span>
+    <h2 class="section-title">The <em>Glow Bar</em> Difference</h2>
+    <p class="section-sub">Every product is handcrafted with natural ingredients, designed to celebrate your skin's natural beauty.</p>
+  </div>
+  <div class="benefits-grid">
+    <div class="benefit-card"><span class="benefit-icon">🌿</span><div class="benefit-title">100% Natural</div><p class="benefit-text">No harmful chemicals. Only clean, natural ingredients that your skin will love.</p></div>
+    <div class="benefit-card"><span class="benefit-icon">✨</span><div class="benefit-title">Glowing Results</div><p class="benefit-text">Visible glow and even skin tone with consistent use of our turmeric formulas.</p></div>
+    <div class="benefit-card"><span class="benefit-icon">💛</span><div class="benefit-title">Affordable Luxury</div><p class="benefit-text">International quality at prices that make premium skincare accessible for every woman.</p></div>
+    <div class="benefit-card"><span class="benefit-icon">🤍</span><div class="benefit-title">Made with Love</div><p class="benefit-text">Handcrafted by a young entrepreneur who cares deeply about every batch.</p></div>
+  </div>
+</section>
+
+<!-- PRODUCTS (ORIGINAL — UNCHANGED) -->
+<section id="products">
+  <div class="section-header">
+    <span class="section-label">Our Collection</span>
+    <h2 class="section-title">Shop <em>Glow Bar</em></h2>
+    <p class="section-sub">Tap any product to explore details, choose your variant, and add to cart.</p>
+  </div>
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- ABOUT (ORIGINAL — UNCHANGED) -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-image">
+      <div class="about-img-frame">
+        <img src="hero-bg.jpg" alt="Ncamisile Khumalo – Founder" onerror="this.src='https://via.placeholder.com/380x500/5C3A1E/F5E6C0?text=Ncamisile'"/>
+      </div>
+    </div>
+    <div class="about-text-side">
+      <span class="section-label about-label">Our Story</span>
+      <h2 class="about-title">Built from <em>Purpose,</em><br/>Powered by Glow</h2>
+      <p class="about-text">Ncamisile Glow Bar was born in the township of eNanda, Durban, from a young woman's dream to help women of colour achieve radiant, glowing skin — affordably and naturally.</p>
+      <p class="about-text">Every product is handcrafted with turmeric and other natural ingredients, carefully selected to celebrate melanin-rich skin. This isn't just skincare — it's self-love in a bottle.</p>
+      <blockquote class="about-quote">"Your glow is your power. I'm just here to help you unlock it."</blockquote>
+      <p class="about-text">Based in Newtown B eNanda, KwaZulu-Natal, every order is packed with care and love. When you order from Ncamisile Glow Bar, you're supporting a township entrepreneur and the women she serves.</p>
+      <div class="about-contact">
+        <a href="https://wa.me/27729254542" target="_blank" rel="noopener">📱 +27 72 925 4542 (WhatsApp)</a>
+        <a href="mailto:ncamisilesiphindile@gmail.com">✉️ ncamisilesiphindile@gmail.com</a>
+        <a href="#">📍 15 Somlandela Drive, Newtown B eNanda</a>
+        <a href="https://www.facebook.com/ncamsile.khumalo.7165" target="_blank" rel="noopener noreferrer">📘 Ncamisile Khumalo on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS (ORIGINAL STRUCTURE — UNCHANGED, extra features injected via JS) -->
+<section id="testimonials">
+  <div class="section-header">
+    <span class="section-label">Happy Customers</span>
+    <h2 class="section-title">Glow <em>Stories</em></h2>
+    <p class="section-sub">Real results from real women. Join thousands who have discovered their glow.</p>
+  </div>
+  <div class="testimonials-grid" id="testimonialsGrid"></div>
+  <div class="add-testimonial-section">
+    <h3>Share Your Glow Story</h3>
+    <p>Have you tried our products? We'd love to hear about your experience!</p>
+    <div class="testimonial-form" id="testimonialForm">
+      <div class="form-group"><label>Your Name</label><input type="text" id="tName" placeholder="e.g. Thandi M."/></div>
+      <div class="form-group"><label>Your Review</label><textarea id="tText" placeholder="Tell us about your glow journey..."></textarea></div>
+      <div class="form-group"><label>Rating</label>
+        <select id="tRating">
+          <option value="5">⭐⭐⭐⭐⭐ – Amazing!</option>
+          <option value="4">⭐⭐⭐⭐ – Great</option>
+          <option value="3">⭐⭐⭐ – Good</option>
+        </select>
+      </div>
+      <button class="submit-testimonial-btn" onclick="submitTestimonial()">✦ Submit My Review</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER (ORIGINAL — UNCHANGED) -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="Ncamisile Glow Bar" style="height:48px;margin-bottom:12px" onerror="this.style.display='none'"/>
+      <div class="nav-logo-text">Ncamisile Glow Bar<span>Natural Skincare · Luxury & Glow</span></div>
+      <p class="footer-desc">Handcrafted natural skincare from eNanda, KwaZulu-Natal. Supporting women's beauty, confidence, and wellness.</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <div class="footer-contact">
+        <div>📍 15 Somlandela Drive<br/>Newtown B eNanda</div>
+        <br/>
+        <div><a href="https://wa.me/27729254542" target="_blank">📱 WhatsApp Us</a></div>
+        <div><a href="mailto:ncamisilesiphindile@gmail.com">✉️ Email Us</a></div>
+        <div><a href="https://www.facebook.com/ncamsile.khumalo.7165" target="_blank" rel="noopener noreferrer">📘 Ncamisile Khumalo</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Ncamisile Glow Bar. All rights reserved.</span>
+    <span>Made with ✦ in eNanda, South Africa</span>
+  </div>
+</footer>
+
+<!-- FLOATING WA BUTTON (ORIGINAL — UNCHANGED) -->
+<a class="float-wa" href="https://wa.me/27729254542" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- PRODUCT MODAL (ORIGINAL — UNCHANGED) -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModalBtn()">✕</button>
+    <div class="modal-inner">
+      <div class="modal-img"><img id="modalImg" src="" alt=""/></div>
+      <div class="modal-details">
+        <div id="modalBadge" class="modal-badge"></div>
+        <div id="modalName" class="modal-name"></div>
+        <div id="modalPrice" class="modal-price"></div>
+        <p id="modalDesc" class="modal-desc"></p>
+        <ul id="modalBenefits" class="modal-benefits"></ul>
+        <div id="variantSection" style="display:none">
+          <div class="modal-variant-label">Choose Size / Variant</div>
+          <div class="modal-variants" id="modalVariants"></div>
+        </div>
+        <button class="modal-add-btn" id="modalAddBtn" onclick="addToCartFromModal()">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CART OVERLAY & DRAWER (ORIGINAL — UNCHANGED) -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <div class="cart-title">Your Cart</div>
+    <button class="cart-close-btn" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="cart-total-row">
+      <span class="cart-total-label">Total</span>
+      <span class="cart-total-amount" id="cartTotal">R0</span>
+    </div>
+    <button class="checkout-wa-btn" onclick="checkoutWhatsApp()">
+      <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Checkout on WhatsApp
+    </button>
+  </div>
+</div>
+
+<!-- TOAST (ORIGINAL — UNCHANGED) -->
+<div class="toast" id="toast"></div>
+
+<!-- ── NEW: Admin password popup ── -->
+<div id="passOverlay">
+  <div id="passBox">
+    <h3>Owner Access ✦</h3>
+    <p>Enter your password to manage the website</p>
+    <input type="password" id="passInput" placeholder="Password" onkeydown="if(event.key==='Enter')doLogin()"/>
+    <button id="passEnter" onclick="doLogin()">✦ Enter Admin Panel</button>
+    <button id="passCancel" onclick="closePass()">Cancel</button>
+  </div>
+</div>
+
+<!-- ── NEW: Admin panel overlay + drawer ── -->
+<div id="apOverlay" onclick="closeAP()"></div>
+<div id="adminPanel">
+  <div class="ap-head">
+    <div>
+      <div class="ap-head-title">✦ Owner Dashboard</div>
+      <div class="ap-head-sub">Ncamisile Glow Bar · Admin Only</div>
+    </div>
+    <button class="ap-close" onclick="closeAP()">✕</button>
+  </div>
+  <div class="ap-body" id="apBody"></div>
+</div>
+
+<!-- ── NEW: Hidden owner trigger ── -->
+<button id="ownerBtn" onclick="openPass()">⚙ Owner</button>
+
+<script>
+// ════════════════════════════════════════════════
+//  DATA  ──  original products (mutable for admin)
+// ════════════════════════════════════════════════
+let PRODUCTS = [
+  {id:1,name:'Pondo Oil',subtitle:'Turmeric Glow Oil',price:80,qty:null,image:'product1.jpg',badge:'Best Seller',badgeClass:'badge-bestseller',accent:'#C9962B',benefit:'Fades dark spots & adds a golden glow',desc:'Our signature Pondo Oil is infused with pure turmeric extract and nourishing carrier oils to brighten, even skin tone, and deliver a lit-from-within glow.',benefits:['Fades hyperpigmentation & dark spots','Brightens and evens skin tone','Deep moisture without greasiness','Anti-inflammatory turmeric formula'],variants:['30ml','60ml','100ml']},
+  {id:2,name:'Glow Soap',subtitle:'Turmeric Bar Soap',price:50,qty:null,image:'product2.jpg',badge:'Organic',badgeClass:'badge-organic',accent:'#7A5C40',benefit:'Deep cleanse + visible brightening',desc:'Handcrafted turmeric soap that gently cleanses while brightening your skin with every wash. No harsh chemicals — just pure natural goodness.',benefits:['Daily brightening cleanser','Reduces acne & blemishes','100% natural ingredients','Suitable for all skin types'],variants:['Single Bar','2-Pack','3-Pack']},
+  {id:3,name:'Body Scrub',subtitle:'Exfoliating Glow Scrub',price:100,qty:null,image:'product3.jpg',badge:'New',badgeClass:'badge-new',accent:'#5C7A4A',benefit:'Exfoliate, brighten & glow',desc:'A luxurious body scrub packed with natural exfoliants and turmeric to slough away dead skin cells, leaving you smooth, radiant, and glowing.',benefits:['Removes dead skin cells','Stimulates circulation','Softens & smooths skin','Enhanced glow after first use'],variants:['150g','250g','500g']},
+  {id:4,name:'Body Shape Pills',subtitle:'Wellness Supplement',price:150,qty:null,image:'product4.jpg',badge:'Wellness',badgeClass:'badge-wellness',accent:'#7A4A6A',benefit:'Support your body goals naturally',desc:'Body Shape Pills are a natural wellness supplement. Take 1 in the morning and 1 in the afternoon after eating to support your wellness journey.',benefits:['Natural formula','Take 2 per day with food','Supports body wellness goals','Handpacked with care'],variants:['1 Month Supply','2 Month Supply']},
+  {id:5,name:'Velvet Sip Tea',subtitle:'Feminine Wellness Iced Tea',price:100,qty:null,image:'product5.jpg',badge:'Organic',badgeClass:'badge-organic',accent:'#2D6A4F',benefit:'100% organic feminine wellness tea',desc:'Velvet Sip is a 100% organic iced tea for feminine wellness. Best consumed cold with ice. Keep refrigerated once opened. ⚠️ Not safe during pregnancy.',benefits:['Helps with period pains','Supports vaginal pH balance','Reduces unpleasant odour','Tightens naturally & keeps fresh'],variants:['240ml','500ml']},
+  {id:6,name:'Belly Buster',subtitle:'Natural Detox Blend',price:130,qty:null,image:'product6.jpg',badge:'New',badgeClass:'badge-new',accent:'#C97B2B',benefit:'Natural detox & belly-flattening blend',desc:'Belly Buster is a natural & organic detox blend. Take one spoon with hot water in the morning on an empty stomach to help flatten and purify.',benefits:['Flushes belly fat naturally','Reduces gut bloating','Take on empty stomach','Natural organic formula'],variants:['Small Jar','Large Jar']}
+];
+
+// ════════════════════════════════════════════════
+//  50 TESTIMONIALS
+// ════════════════════════════════════════════════
+const ALL_T = [
+  {name:'Zinhle M.',text:"uTumeric Oil foverever wona angeke ngisawuyeka we Ncam'Ncam ngiwusebenzisa everyday coz uysangisiza completely! Dark spots are gone in 3 weeks. I'm obsessed!",stars:5},
+  {name:'Nandi K.',text:"Glow Soap is all I use now. My skin is so bright and even — everyone keeps asking my secret!",stars:5},
+  {name:'Thabo S.',text:"ngathengela imama lami Body Scrub manje every month mele ngiy budgetele coz iyamsiza and she absolutely loves it. Worth every rand!",stars:5},
+  {name:'Ayanda P.',text:"The Velvet Sip Tea is amazing. Noticed a difference in the first week. Highly recommend for mina!",stars:5},
+  {name:'Lungile D.',text:"Belly Buster really works! Lost bloating in 10 days. I feel lighter and more confident every morning.",stars:5},
+  {name:'Sipho N.',text:"Ordered the Pondo Oil for my wife — she cried happy tears when she saw her skin after two weeks!",stars:5},
+  {name:'Nomsa T.',text:"Body Shape Pills combined with morning tea? Game changer. My waistline thanks Ncamisile every day.",stars:5},
+  {name:'Buhle Z.',text:"The Glow Soap lathers so beautifully and leaves my skin feeling silky. Never switching brands again.",stars:5},
+  {name:'Thandiwe M.',text:"I was skeptical about natural products but the Body Scrub proved me completely wrong. Skin is glowing!",stars:5},
+  {name:'Andile K.',text:"My girlfriend begged me to buy the full set. Best surprise gift I ever gave. She's glowing every day.",stars:5},
+  {name:'Lerato B.',text:"Pondo Oil sorted out my dark knees and elbows within a month. Absolute miracle in a bottle!",stars:5},
+  {name:'Precious W.',text:"Velvet Sip Tea helped with my period cramps more than any medication. I order every month now.",stars:5},
+  {name:'Ntombi H.',text:"The Body Scrub smells divine and leaves skin baby soft. My husband notices the difference too!",stars:5},
+  {name:'Mpho R.',text:"Belly Buster on an empty stomach every morning — down two dress sizes in 6 weeks. Unbelievable!",stars:5},
+  {name:'Simangele V.',text:"Never trusted online skincare until Ncamisile Glow Bar. The quality is world-class at local prices.",stars:5},
+  {name:'Zanele O.',text:"ngithenge u tumeric Oil and the Glow Soap together. My skin has never looked this healthy and glowing!",stars:5},
+  {name:'Khanyi J.',text:"Ncamisile muhle umsebenzi wakho. These products are the real deal. Skin transformation in just weeks.",stars:5},
+  {name:'Tumi F.',text:"My confidence is back after years of struggling with uneven skin. u Tumeric oil uyangisiza futhi ngeke ngsawuyeka.",stars:5},
+  {name:'Nokwanda G.',text:"I recommended the Glow Bar to my whole family. We all use the Body Scrub and Soap now. Best decision!",stars:5},
+  {name:'Dikeledi S.',text:"The packaging is beautiful and the product works even better than it looks. 10 out of 10 every time.",stars:5},
+  {name:'Phindile A.',text:"I battle oily skin and the Glow Soap is the only product that has ever balanced it properly. Love it!",stars:5},
+  {name:'Mhlengi C.',text:"Bought the Belly Buster as a birthday gift for my sister. She's obsessed and already on her third jar!",stars:5},
+  {name:'Sbongile L.',text:"The Pondo Oil doubles as a hair serum and face oil. So versatile and the results speak for themselves.",stars:5},
+  {name:'Nokuthula E.',text:"I was struggling with dark spots for years. Three weeks of Pondo Oil and I barely recognise myself!",stars:5},
+  {name:'Hlengiwe P.',text:"Velvet Sip Tea changed my feminine wellness routine completely. Feeling fresh and balanced every day.",stars:5},
+  {name:'Yolanda M.',text:"The Body Scrub is so thick and rich — feels like a spa treatment at home. Skin is smooth for days!",stars:5},
+  {name:'Fikile T.',text:"I stack the Belly Buster with morning water and do light exercise. Results came faster than expected!",stars:5},
+  {name:'Nthabiseng D.',text:"The Glow Soap cleared my bacne in two weeks flat. I've never been this confident in a swimsuit before.",stars:5},
+  {name:'Lungelo B.',text:"Ncamisile's products are the only things my skin responds well to. Pure ingredients make a difference!",stars:5},
+  {name:'Sithembile N.',text:"Ordered the full skincare set and my skin has never been more even. Like a professional facial every day!",stars:5},
+  {name:'Palesa K.',text:"Body Shape Pills helped reduce my appetite naturally. No jittery feeling, just results. Really impressed.",stars:5},
+  {name:'Zodwa R.',text:"Pondo Oil has replaced my expensive international moisturiser. Better results for a fraction of the price!",stars:5},
+  {name:'Busisiwe F.',text:"The Velvet Sip Tea tastes amazing and works wonders. Period week is no longer the worst week of my month.",stars:5},
+  {name:'Thandeka V.',text:"My skin used to be dull and tired-looking. After the Glow Soap and Scrub combo — people think I'm glowing!",stars:5},
+  {name:'Nokwazi C.',text:"I love that Ncamisile uses real natural ingredients. You can smell and feel the difference instantly.",stars:5},
+  {name:'Nombuso A.',text:"Three months in and I've tried every product. The Pondo Oil is my absolute favourite daily essential!",stars:5},
+  {name:'Lindiwe E.',text:"The Body Scrub is perfect for dry winter skin. One use and my legs went from ashy to smooth and bright!",stars:5},
+  {name:'Sibusisiwe H.',text:"Belly Buster with lemon water first thing in the morning. Best morning routine decision I ever made.",stars:5},
+  {name:'Nokukhanya J.',text:"My skin was plagued with post-inflammatory marks. The Pondo Oil cleared it all up in under a month!",stars:5},
+  {name:'Zandile W.',text:"Glow Soap lathers so beautifully and my skin feels amazing after every shower. Highly recommend!",stars:5},
+  {name:'Thulisile M.',text:"I travel with the Pondo Oil everywhere now. My skin stays hydrated and bright even on long flights.",stars:5},
+  {name:'Nobuhle O.',text:"The Velvet Sip Tea helped with bloating and discomfort I've had for years. So grateful I found this!",stars:5},
+  {name:'Sandisiwe B.',text:"Body Shape Pills really suppressed my sugar cravings naturally. Combined with good eating, the results show!",stars:5},
+  {name:'Mthokozisi P.',text:"Bought for my mom — she called crying because her age spots are fading. Pondo Oil is liquid gold!",stars:5},
+  {name:'Ntombizonke L.',text:"The Body Scrub is so satisfying to use. Skin is baby smooth after one session. Already on my second jar!",stars:5},
+  {name:'Cebile T.',text:"Never buying expensive imported skincare again. Ncamisile Glow Bar delivers better results naturally.",stars:5},
+  {name:'Buyisile N.',text:"The Glow Soap is gentle enough for my sensitive skin yet powerful enough to really brighten and even my tone.",stars:5},
+  {name:'Khanyisile D.',text:"Belly Buster in the mornings has become my non-negotiable ritual. My stomach is so much flatter now!",stars:5},
+  {name:'Nomcebo S.',text:"Pondo Oil on my face before bed and I wake up looking like I've had eight hours of sleep every single night.",stars:5},
+  {name:'Nolwazi F.',text:"Supporting a township entrepreneur who makes world-class products? That's an easy yes from me every time!",stars:5}
+];
+
+// badge options for admin
+const BADGES = [
+  {label:'Best Seller',cls:'badge-bestseller',bg:'#C9962B',fg:'#fff'},
+  {label:'New',cls:'badge-new',bg:'#5C3A1E',fg:'#fff'},
+  {label:'Organic',cls:'badge-organic',bg:'#5C7A4A',fg:'#fff'},
+  {label:'Wellness',cls:'badge-wellness',bg:'#7A4A6A',fg:'#fff'},
+  {label:'Popular',cls:'badge-bestseller',bg:'#A07020',fg:'#fff'},
+  {label:'Limited',cls:'badge-new',bg:'#C97B2B',fg:'#fff'}
+];
+
+// ════════════════════════════════════════════════
+//  STATE
+// ════════════════════════════════════════════════
+let cart = [];
+let currentProduct = null;
+let selectedVariant = null;
+let userTestimonials = [];   // user-submitted, shown at top
+let loveMap = {};            // { cardKey: count }
+let lovedSet = {};           // { cardKey: bool } — this browser's loves
+let replyMap = {};           // { cardKey: text }
+let isAdmin = false;
+let adminEdits = {};         // { productId: {field:value,...} }
+const PASS = 'Ncami2025';
+const SHOW = 6;
+const ROTATE_MS = 10 * 60 * 60 * 1000; // 10 hours
+
+// ════════════════════════════════════════════════
+//  NOTIFICATION BANNER
+// ════════════════════════════════════════════════
+const NOTIFS = [
+  '✦ Someone just ordered Pondo Oil from eBhambayi',
+  '✦ Zinhle from inanda glebe loved the Glow Soap!',
+  '3 people are viewing Body Scrub right now ✦',
+  '✦ Nandi from bester just placed an order',
+  'Belly Buster is trending this week around inanda! ✦',
+  '✦ Velvet Sip Tea just received 5 new five-star reviews',
+  '✦ Thabo from machobeni ordered the full skincare set',
+  'Body Shape Pills are going fast — order yours now ✦',
+  '✦ Ayanda just submitted a glowing review',
+  'Free delivery available — chat on WhatsApp ✦',
+  '✦ Sisipho from eNanda ordered Pondo Oil again',
+  'Handcrafted with love in KwaZulu-Natal ✦'
+];
+let nI = 0, nOff = false, nTmr;
+function showNotif() {
+  if (nOff) return;
+  document.getElementById('nbText').textContent = NOTIFS[nI % NOTIFS.length];
+  document.getElementById('notifBanner').classList.add('vis');
+  nI++;
+  nTmr = setTimeout(() => {
+    document.getElementById('notifBanner').classList.remove('vis');
+    setTimeout(() => { if (!nOff) showNotif(); }, 1800);
+  }, 5500);
+}
+document.getElementById('nbClose').addEventListener('click', () => {
+  nOff = true; clearTimeout(nTmr);
+  document.getElementById('notifBanner').classList.remove('vis');
+  setTimeout(() => { nOff = false; nI++; showNotif(); }, 30000);
+});
+setTimeout(showNotif, 3000);
+
+// ════════════════════════════════════════════════
+//  MARQUEE  (original logic)
+// ════════════════════════════════════════════════
+const marqueeItems = ['✦ Natural Skincare','✦ Turmeric Glow','✦ Made in South Africa','✦ Organic Ingredients','✦ Glow Naturally','✦ Feel Confident','✦ Township Beauty','✦ Premium Quality'];
+const mi = document.getElementById('marqueeInner');
+[...marqueeItems,...marqueeItems].forEach(t => { const s = document.createElement('span'); s.textContent = t; mi.appendChild(s); });
+
+// ════════════════════════════════════════════════
+//  NAVBAR  (original logic)
+// ════════════════════════════════════════════════
+window.addEventListener('scroll', () => document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50));
+document.getElementById('hamburger').addEventListener('click', () => document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open')));
+
+// ════════════════════════════════════════════════
+//  RENDER PRODUCTS  (original logic, now reads mutable PRODUCTS)
+// ════════════════════════════════════════════════
+function renderProducts() {
+  document.getElementById('productsGrid').innerHTML = PRODUCTS.map(p => `
+    <div class="product-card" onclick="openModal(${p.id})">
+      <div class="product-img">
+        <img src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.src='https://via.placeholder.com/400/F5E6C0/5C3A1E?text=${encodeURIComponent(p.name)}'"/>
+        <span class="product-badge ${p.badgeClass}">${p.badge}</span>
+      </div>
+      <div class="product-info">
+        <div class="product-name">${p.name}</div>
+        <div class="product-benefit">${p.benefit}</div>
+        <div class="product-footer">
+          <span class="product-price">R${p.price}</span>
+          <button class="add-to-cart-btn" id="atcBtn${p.id}" onclick="event.stopPropagation();quickAdd(${p.id})">Add to Cart</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+// ════════════════════════════════════════════════
+//  MODAL  (original logic)
+// ════════════════════════════════════════════════
+function openModal(id) {
+  currentProduct = PRODUCTS.find(p => p.id === id);
+  if (!currentProduct) return;
+  selectedVariant = currentProduct.variants[0];
+  document.getElementById('modalImg').src = currentProduct.image;
+  document.getElementById('modalImg').onerror = function(){this.src=`https://via.placeholder.com/400/F5E6C0/5C3A1E?text=${encodeURIComponent(currentProduct.name)}`};
+  document.getElementById('modalName').textContent = currentProduct.name;
+  document.getElementById('modalPrice').textContent = `R${currentProduct.price}`;
+  document.getElementById('modalDesc').textContent = currentProduct.desc;
+  const badge = document.getElementById('modalBadge');
+  badge.textContent = currentProduct.badge; badge.className = `modal-badge ${currentProduct.badgeClass}`;
+  document.getElementById('modalBenefits').innerHTML = currentProduct.benefits.map(b => `<li>${b}</li>`).join('');
+  const vs = document.getElementById('variantSection');
+  if (currentProduct.variants && currentProduct.variants.length) {
+    vs.style.display = 'block';
+    document.getElementById('modalVariants').innerHTML = currentProduct.variants.map((v,i) =>
+      `<button class="variant-btn${i===0?' active':''}" onclick="selectVariant('${v}',this)">${v}</button>`).join('');
+  } else { vs.style.display = 'none'; }
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(e) { if (e.target === document.getElementById('modalOverlay')) closeModalBtn(); }
+function closeModalBtn() { document.getElementById('modalOverlay').classList.remove('open'); document.body.style.overflow = ''; }
+function selectVariant(v, btn) {
+  selectedVariant = v;
+  document.querySelectorAll('.variant-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function addToCartFromModal() { if (currentProduct) { addToCart(currentProduct, selectedVariant); closeModalBtn(); } }
+function quickAdd(id) { const p = PRODUCTS.find(x => x.id === id); addToCart(p, p.variants[0]); }
+
+// ════════════════════════════════════════════════
+//  CART  (original logic)
+// ════════════════════════════════════════════════
+function addToCart(product, variant) {
+  const key = `${product.id}-${variant}`;
+  const ex = cart.find(i => i.key === key);
+  if (ex) ex.qty++; else cart.push({key, product, variant, qty:1});
+  updateCartUI();
+  showToast(`${product.name} added to cart ✦`);
+  const btn = document.getElementById(`atcBtn${product.id}`);
+  if (btn) { btn.textContent='✓ Added'; btn.classList.add('added'); setTimeout(()=>{btn.textContent='Add to Cart';btn.classList.remove('added');},1500); }
+}
+function removeFromCart(key) { cart = cart.filter(i => i.key !== key); updateCartUI(); }
+function changeQty(key, delta) {
+  const item = cart.find(i => i.key === key);
+  if (!item) return;
+  item.qty += delta;
+  if (item.qty <= 0) removeFromCart(key); else updateCartUI();
+}
+function updateCartUI() {
+  const total = cart.reduce((s,i)=>s+(i.product.price*i.qty),0);
+  const count = cart.reduce((s,i)=>s+i.qty,0);
+  const cEl = document.getElementById('cartCount');
+  cEl.textContent = count; cEl.classList.toggle('show', count > 0);
+  document.getElementById('cartTotal').textContent = `R${total}`;
+  document.getElementById('cartFooter').style.display = cart.length ? 'block' : 'none';
+  renderCartItems();
+}
+function renderCartItems() {
+  const body = document.getElementById('cartBody');
+  if (!cart.length) { body.innerHTML=`<div class="cart-empty"><span class="empty-icon">🛒</span>Your cart is empty.<br/>Explore our glow collection!</div>`; return; }
+  body.innerHTML = cart.map(item=>`
+    <div class="cart-item">
+      <div class="cart-item-img"><img src="${item.product.image}" alt="${item.product.name}" onerror="this.src='https://via.placeholder.com/64/F5E6C0/5C3A1E?text=✦'"/></div>
+      <div class="cart-item-info">
+        <div class="cart-item-name">${item.product.name}</div>
+        <div class="cart-item-variant">${item.variant}</div>
+        <div class="cart-item-price">R${item.product.price*item.qty}</div>
+        <div class="cart-item-qty">
+          <button class="qty-btn" onclick="changeQty('${item.key}',-1)">−</button>
+          <span class="qty-num">${item.qty}</span>
+          <button class="qty-btn" onclick="changeQty('${item.key}',1)">+</button>
+        </div>
+      </div>
+      <button class="cart-item-remove" onclick="removeFromCart('${item.key}')" aria-label="Remove">✕</button>
+    </div>`).join('');
+}
+function toggleCart() {
+  const d = document.getElementById('cartDrawer'), o = document.getElementById('cartOverlay');
+  const open = d.classList.toggle('open');
+  o.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+document.getElementById('cartToggle').addEventListener('click', toggleCart);
+
+// ════════════════════════════════════════════════
+//  WHATSAPP CHECKOUT  (original logic)
+// ════════════════════════════════════════════════
+function checkoutWhatsApp() {
+  if (!cart.length) return;
+  const lines = cart.map(i=>`- ${i.product.name} (${i.variant}) x${i.qty} = R${i.product.price*i.qty}`);
+  const total = cart.reduce((s,i)=>s+(i.product.price*i.qty),0);
+  const msg = `Hi Ncamisile! 🌟 I'd like to place an order:\n\n${lines.join('\n')}\n\n*Total: R${total}*\n\nPlease confirm availability and delivery details. Thank you! ✨`;
+  window.open(`https://wa.me/27729254542?text=${encodeURIComponent(msg)}`, '_blank');
+}
+
+// ════════════════════════════════════════════════
+//  TESTIMONIALS  (NEW: 50 rotating + love + reply)
+// ════════════════════════════════════════════════
+function getSlice() {
+  const idx = Math.floor(Date.now() / ROTATE_MS);
+  const start = (idx * SHOW) % ALL_T.length;
+  const out = [];
+  for (let i = 0; i < SHOW; i++) out.push(ALL_T[(start + i) % ALL_T.length]);
+  return out;
+}
+
+function renderTestimonials() {
+  // user-submitted always at top, then rotating slice
+  const list = [...userTestimonials, ...getSlice()];
+  document.getElementById('testimonialsGrid').innerHTML = list.map((t, i) => {
+    const k = `t${i}`;
+    const loves = loveMap[k] || 0;
+    const loved = lovedSet[k] || false;
+    const reply = replyMap[k] || '';
+    return `
+    <div class="testimonial-card">
+      <div class="testimonial-stars">${'★'.repeat(t.stars)}</div>
+      <p class="testimonial-text">"${t.text}"</p>
+      <div class="testimonial-author">— ${t.name}</div>
+      ${reply ? `<div class="owner-reply"><div class="owner-reply-lbl">✦ Reply from Ncamisile</div><div class="owner-reply-txt">${reply}</div></div>` : ''}
+      <div class="t-actions">
+        <button class="love-btn${loved?' loved':''}" onclick="toggleLove('${k}',this)">${loved?'❤️':'🤍'} Love${loves>0?' ('+loves+')':''}</button>
+        <button class="reply-btn" onclick="toggleReply('${k}')">✦ Reply</button>
+      </div>
+      <div class="reply-wrap" id="rw${k}">
+        <textarea placeholder="Write a reply as Ncamisile..." id="rt${k}"></textarea>
+        <button class="reply-send" onclick="sendReply('${k}')">Send ✦</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function toggleLove(k, btn) {
+  if (lovedSet[k]) {
+    lovedSet[k] = false;
+    loveMap[k] = Math.max(0, (loveMap[k]||1) - 1);
+  } else {
+    lovedSet[k] = true;
+    loveMap[k] = (loveMap[k]||0) + 1;
+  }
+  const loved = lovedSet[k], n = loveMap[k];
+  btn.className = 'love-btn' + (loved?' loved':'');
+  btn.innerHTML = (loved?'❤️':'🤍') + ' Love' + (n>0?' ('+n+')':'');
+}
+
+function toggleReply(k) {
+  const rw = document.getElementById('rw'+k);
+  rw.classList.toggle('open');
+  if (rw.classList.contains('open')) document.getElementById('rt'+k).focus();
+}
+
+function sendReply(k) {
+  const txt = document.getElementById('rt'+k).value.trim();
+  if (!txt) { showToast('Please type a reply first ✦'); return; }
+  replyMap[k] = txt;
+  renderTestimonials();
+  showToast('Reply posted! ✦');
+}
+
+function submitTestimonial() {
+  const name = document.getElementById('tName').value.trim();
+  const text = document.getElementById('tText').value.trim();
+  const stars = parseInt(document.getElementById('tRating').value);
+  if (!name||!text) { showToast('Please fill in your name and review ✦'); return; }
+  userTestimonials.unshift({name, text, stars});
+  renderTestimonials();
+  document.getElementById('tName').value='';
+  document.getElementById('tText').value='';
+  document.getElementById('tRating').value='5';
+  showToast('Thank you for your review! ✦');
+}
+
+// auto-rotate every 10 hours
+setInterval(() => { loveMap={}; lovedSet={}; replyMap={}; renderTestimonials(); }, ROTATE_MS);
+
+// ════════════════════════════════════════════════
+//  TOAST  (original logic)
+// ════════════════════════════════════════════════
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove('show'), 2800);
+}
+
+// ════════════════════════════════════════════════
+//  ADMIN — PASSWORD
+// ════════════════════════════════════════════════
+function openPass() {
+  document.getElementById('passOverlay').classList.add('on');
+  document.getElementById('passInput').value='';
+  document.getElementById('passInput').classList.remove('err');
+  setTimeout(()=>document.getElementById('passInput').focus(),200);
+}
+function closePass() { document.getElementById('passOverlay').classList.remove('on'); }
+function doLogin() {
+  if (document.getElementById('passInput').value === PASS) {
+    isAdmin = true;
+    document.body.classList.add('admin-mode');
+    document.getElementById('adminBadge').classList.add('on');
+    closePass();
+    openAP();
+    showToast('Welcome back, Ncamisile! ✦');
+  } else {
+    const inp = document.getElementById('passInput');
+    inp.classList.add('err');
+    setTimeout(()=>inp.classList.remove('err'),500);
+    showToast('Wrong password. Try again.');
+  }
+}
+
+// ════════════════════════════════════════════════
+//  ADMIN — PANEL
+// ════════════════════════════════════════════════
+function openAP() {
+  if (!isAdmin) { openPass(); return; }
+  buildAP();
+  document.getElementById('adminPanel').classList.add('on');
+  document.getElementById('apOverlay').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function closeAP() {
+  document.getElementById('adminPanel').classList.remove('on');
+  document.getElementById('apOverlay').classList.remove('on');
+  document.body.style.overflow = '';
+}
+function doLogout() {
+  isAdmin = false; adminEdits = {};
+  document.body.classList.remove('admin-mode');
+  document.getElementById('adminBadge').classList.remove('on');
+  closeAP();
+  renderTestimonials();
+  showToast('Logged out ✦');
+}
+
+function buildAP() {
+  document.getElementById('apBody').innerHTML = `
+    <div class="ap-sec">Manage Products</div>
+    <div id="apProdList"></div>
+    <button class="ap-add-btn" onclick="apAddProduct()">+ Add New Product</button>
+    <div class="ap-sec" style="margin-top:28px">Save</div>
+    <button id="apSave" onclick="apSave()">✦ Save All Changes — Go Live</button>
+    <button id="apLogout" onclick="doLogout()">⏻ Logout</button>`;
+  buildAPList();
+}
+
+function buildAPList() {
+  const el = document.getElementById('apProdList');
+  if (!el) return;
+  el.innerHTML = PRODUCTS.map(p => {
+    const e = adminEdits[p.id] || {};
+    const name    = e.name    !== undefined ? e.name    : p.name;
+    const price   = e.price   !== undefined ? e.price   : p.price;
+    const qty     = e.qty     !== undefined ? e.qty     : p.qty;
+    const benefit = e.benefit !== undefined ? e.benefit : p.benefit;
+    const desc    = e.desc    !== undefined ? e.desc    : p.desc;
+    const badge   = e.badge   !== undefined ? e.badge   : p.badge;
+    const bCls    = e.badgeClass !== undefined ? e.badgeClass : p.badgeClass;
+    const variants= e.variants !== undefined ? e.variants : p.variants;
+    const image   = e.image   !== undefined ? e.image   : p.image;
+    return `
+    <div class="ap-prod" id="app${p.id}">
+      <button class="ap-prod-tog" onclick="apToggle(${p.id})">
+        <img src="${image}" onerror="this.src='https://via.placeholder.com/44/F5E6C0/5C3A1E?text=✦'" alt="${name}"/>
+        <div class="ap-prod-info">
+          <div class="ap-prod-name">${name}</div>
+          <div class="ap-prod-price">R${price}${qty!==null&&qty!==''?' · Stock: '+qty:''}</div>
+        </div>
+        <span class="ap-arrow">▼</span>
+      </button>
+      <div class="ap-fields">
+        <label class="ap-lbl">Product Name</label>
+        <input class="ap-input" type="text" value="${name}" oninput="se(${p.id},'name',this.value)"/>
+
+        <label class="ap-lbl">Price (R)</label>
+        <input class="ap-input" type="number" value="${price}" oninput="se(${p.id},'price',parseFloat(this.value)||0)"/>
+
+        <label class="ap-lbl">Stock Quantity (optional)</label>
+        <div class="qty-field-row">
+          <input type="number" value="${qty!==null?qty:''}" placeholder="—" oninput="se(${p.id},'qty',this.value===''?null:parseInt(this.value)||0)"/>
+          <span class="qty-badge">units in stock</span>
+        </div>
+
+        <label class="ap-lbl">Short Benefit (card tagline)</label>
+        <input class="ap-input" type="text" value="${benefit}" oninput="se(${p.id},'benefit',this.value)"/>
+
+        <label class="ap-lbl">Full Description</label>
+        <textarea class="ap-input ta" oninput="se(${p.id},'desc',this.value)">${desc}</textarea>
+
+        <label class="ap-lbl">Image Filename (e.g. product1.jpg)</label>
+        <input class="ap-input" type="text" value="${image}" oninput="se(${p.id},'image',this.value)"/>
+
+        <label class="ap-lbl">Badge</label>
+        <div class="badge-row">
+          ${BADGES.map(b=>`<span class="bc${badge===b.label?' sel':''}" style="background:${b.bg};color:${b.fg}" onclick="setBadge(${p.id},'${b.label}','${b.cls}',this)">${b.label}</span>`).join('')}
+        </div>
+
+        <label class="ap-lbl">Variants / Sizes</label>
+        <div class="ve">
+          <div class="vc-row" id="vcr${p.id}">
+            ${variants.map((v,vi)=>`<span class="vc">${v}<button class="vc-del" onclick="delVar(${p.id},${vi})">✕</button></span>`).join('')}
+          </div>
+          <div class="va-row">
+            <input class="va-inp" type="text" placeholder="Add variant e.g. 200ml" id="vai${p.id}" onkeydown="if(event.key==='Enter'){event.preventDefault();addVar(${p.id})}"/>
+            <button class="va-add" onclick="addVar(${p.id})">+ Add</button>
+          </div>
+        </div>
+
+        <button class="ap-del-btn" onclick="delProd(${p.id})">✕ Remove This Product</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function apToggle(id) { document.getElementById('app'+id).classList.toggle('open'); }
+function se(id,field,val) { if(!adminEdits[id])adminEdits[id]={}; adminEdits[id][field]=val; }
+function setBadge(id,label,cls,el) {
+  se(id,'badge',label); se(id,'badgeClass',cls);
+  el.closest('.badge-row').querySelectorAll('.bc').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');
+}
+function addVar(id) {
+  const inp=document.getElementById('vai'+id); const val=inp.value.trim(); if(!val) return;
+  if(!adminEdits[id])adminEdits[id]={};
+  const cur=adminEdits[id].variants!==undefined?adminEdits[id].variants:[...(PRODUCTS.find(p=>p.id===id).variants||[])];
+  cur.push(val); adminEdits[id].variants=cur; inp.value='';
+  buildAPList(); document.getElementById('app'+id).classList.add('open');
+}
+function delVar(pid,vi) {
+  if(!adminEdits[pid])adminEdits[pid]={};
+  const p=PRODUCTS.find(x=>x.id===pid);
+  const cur=adminEdits[pid].variants!==undefined?adminEdits[pid].variants:[...p.variants];
+  cur.splice(vi,1); adminEdits[pid].variants=cur;
+  buildAPList(); document.getElementById('app'+pid).classList.add('open');
+}
+function delProd(id) {
+  if(!confirm('Remove this product from the website?')) return;
+  PRODUCTS=PRODUCTS.filter(p=>p.id!==id); delete adminEdits[id];
+  buildAPList(); showToast('Product removed ✦');
+}
+function apAddProduct() {
+  const nid=Date.now();
+  PRODUCTS.push({id:nid,name:'New Product',subtitle:'',price:100,qty:null,image:'product1.jpg',badge:'New',badgeClass:'badge-new',accent:'#C9962B',benefit:'Describe the main benefit here',desc:'Full product description.',benefits:['Benefit one','Benefit two'],variants:['Standard']});
+  buildAPList();
+  setTimeout(()=>{
+    const el=document.getElementById('app'+nid);
+    if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('open');}
+  },100);
+  showToast('New product added — fill in the details! ✦');
+}
+function apSave() {
+  // apply edits to PRODUCTS
+  PRODUCTS=PRODUCTS.map(p=>{const e=adminEdits[p.id];return e?{...p,...e}:p;});
+  adminEdits={};
+  renderProducts();
+  buildAPList();
+  closeAP();
+  showToast('All changes saved & live! ✦');
+}
+
+// ════════════════════════════════════════════════
+//  INIT
+// ════════════════════════════════════════════════
+renderProducts();
+renderCartItems();
+renderTestimonials();
+</script>
+</body>
+</html>
